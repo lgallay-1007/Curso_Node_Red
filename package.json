@@ -1,0 +1,25 @@
+{
+    "name": "node-red-project",
+    "description": "A Node-RED Project",
+    "version": "0.0.1",
+    "private": true,
+    "dependencies": {
+        "@flowfuse/node-red-dashboard": "~1.26.0",
+        "@flowfuse/node-red-dashboard-2-ui-led": "~1.1.0",
+        "node-red-contrib-chatgpt": "~0.1.0",
+        "node-red-contrib-float": "~1.0.3",
+        "node-red-contrib-fs": "~1.4.1",
+        "node-red-contrib-google-cloud": "~0.0.26",
+        "node-red-contrib-mdashboard": "~2.19.4-beta",
+        "node-red-contrib-modbus": "~5.30.0",
+        "node-red-contrib-remote": "~1.6.1",
+        "node-red-contrib-remote-io": "~3.1.1",
+        "node-red-contrib-s7": "~3.1.0",
+        "node-red-contrib-telegrambot": "~16.3.1",
+        "node-red-contrib-ui-svg": "~2.3.3",
+        "node-red-contrib-whatsapp-cmb": "~1.0.3",
+        "node-red-dashboard": "~3.4.0",
+        "node-red-node-email": "~3.0.3",
+        "node-red-node-telegrambot": "~0.1.6"
+    }
+}
